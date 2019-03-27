@@ -1,4 +1,4 @@
-* All the members of the group where present in the meeting
+All the members of the group where present in the meeting
 
 * Today we decided to make some improvements in the application, basically in the interface design.
 
