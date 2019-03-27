@@ -1,4 +1,4 @@
-* All the members of the group but Vladi were present in the meeting.
+All the members of the group were present in the meeting.
 
 * Today we decided to take some measures in order to improve the interface design of the application.
 
